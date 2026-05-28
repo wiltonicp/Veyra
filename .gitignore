@@ -1,0 +1,13 @@
+node_modules
+dist
+.turbo
+apps/desktop/dist
+apps/desktop/.vite
+apps/desktop/src-tauri/target
+cache/images
+cache/backdrops
+data/*.db
+data/*.sqlite
+data/*.log
+tools/
+

@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["apps/desktop/src/*"],
+      "@veyra/types": ["packages/types/src/index.ts"],
+      "@veyra/emby-client": ["packages/emby-client/src/index.ts"],
+      "@veyra/player-bridge": ["packages/player-bridge/src/index.ts"],
+      "@veyra/state": ["packages/state/src/index.ts"],
+      "@veyra/core": ["packages/core/src/index.ts"],
+      "@tauri-apps/api": ["node_modules/@tauri-apps/api/index.d.ts"],
+      "@tauri-apps/api/*": ["node_modules/@tauri-apps/api/*"]
+    }
+  }
+}

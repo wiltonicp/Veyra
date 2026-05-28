@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Default desktop capability for Veyra","local":true,"windows":["main"],"permissions":["core:default","dialog:default","fs:default","opener:default"]}}

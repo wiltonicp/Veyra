@@ -1,0 +1,16 @@
+{
+  "name": "veyra",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@11.3.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @veyra/desktop",
+    "build": "npm run build --workspace @veyra/desktop",
+    "lint": "npm run lint --workspace @veyra/desktop",
+    "check": "npm run check --workspace @veyra/desktop"
+  }
+}
