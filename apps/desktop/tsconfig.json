@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo"
+  },
+  "include": [
+    "src",
+    "../../packages/types/src",
+    "../../packages/emby-client/src",
+    "../../packages/player-bridge/src",
+    "../../packages/state/src",
+    "../../packages/core/src"
+  ]
+}
